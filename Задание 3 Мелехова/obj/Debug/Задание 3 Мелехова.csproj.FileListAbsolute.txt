@@ -1,0 +1,7 @@
+C:\Users\st310-06\Desktop\Задания Мелехова Марина\Задание 3 Мелехова\obj\Debug\Задание 3 Мелехова.csproj.AssemblyReference.cache
+C:\Users\st310-06\Desktop\Задания Мелехова Марина\Задание 3 Мелехова\obj\Debug\Задание 3 Мелехова.csproj.CoreCompileInputs.cache
+C:\Users\st310-06\Desktop\Задания Мелехова Марина\Задание 3 Мелехова\bin\Debug\Задание 3 Мелехова.exe.config
+C:\Users\st310-06\Desktop\Задания Мелехова Марина\Задание 3 Мелехова\bin\Debug\Задание 3 Мелехова.exe
+C:\Users\st310-06\Desktop\Задания Мелехова Марина\Задание 3 Мелехова\bin\Debug\Задание 3 Мелехова.pdb
+C:\Users\st310-06\Desktop\Задания Мелехова Марина\Задание 3 Мелехова\obj\Debug\Задание 3 Мелехова.exe
+C:\Users\st310-06\Desktop\Задания Мелехова Марина\Задание 3 Мелехова\obj\Debug\Задание 3 Мелехова.pdb
